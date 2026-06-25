@@ -1,0 +1,605 @@
+# JUZ 30 - AL-QURAN
+# Format: NOMOR_SURAH|NAMA_SURAH|NOMOR_AYAT|ARAB|TERJEMAHAN_INDONESIA
+# Terjemahan: Kementerian Agama Republik Indonesia (Kemenag)
+
+78|An-Naba|1|عَمَّ يَتَسَاءَلُونَ|Tentang apakah mereka saling bertanya-tanya?
+78|An-Naba|2|عَنِ النَّبَإِ الْعَظِيمِ|Tentang berita yang besar (hari Kebangkitan),
+78|An-Naba|3|الَّذِي هُمْ فِيهِ مُخْتَلِفُونَ|yang dalam hal itu mereka berselisih.
+78|An-Naba|4|كَلَّا سَيَعْلَمُونَ|Sekali-kali tidak! Kelak mereka akan mengetahui,
+78|An-Naba|5|ثُمَّ كَلَّا سَيَعْلَمُونَ|sekali lagi tidak! Kelak mereka akan mengetahui.
+78|An-Naba|6|أَلَمْ نَجْعَلِ الْأَرْضَ مِهَادًا|Bukankah Kami telah menjadikan bumi sebagai hamparan,
+78|An-Naba|7|وَالْجِبَالَ أَوْتَادًا|dan gunung-gunung sebagai pasak?
+78|An-Naba|8|وَخَلَقْنَاكُمْ أَزْوَاجًا|Dan Kami menciptakan kamu berpasang-pasangan,
+78|An-Naba|9|وَجَعَلْنَا نَوْمَكُمْ سُبَاتًا|dan Kami menjadikan tidurmu untuk istirahat,
+78|An-Naba|10|وَجَعَلْنَا اللَّيْلَ لِبَاسًا|dan Kami menjadikan malam sebagai pakaian,
+78|An-Naba|11|وَجَعَلْنَا النَّهَارَ مَعَاشًا|dan Kami menjadikan siang untuk mencari penghidupan,
+78|An-Naba|12|وَبَنَيْنَا فَوْقَكُمْ سَبْعًا شِدَادًا|dan Kami membangun di atasmu tujuh (langit) yang kukuh,
+78|An-Naba|13|وَجَعَلْنَا سِرَاجًا وَهَّاجًا|dan Kami menjadikan pelita yang terang-benderang (matahari),
+78|An-Naba|14|وَأَنزَلْنَا مِنَ الْمُعْصِرَاتِ مَاءً ثَجَّاجًا|dan Kami menurunkan dari awan air yang tercurah dengan deras,
+78|An-Naba|15|لِّنُخْرِجَ بِهِ حَبًّا وَنَبَاتًا|agar Kami menumbuhkan dengan air itu biji-bijian dan tanam-tanaman,
+78|An-Naba|16|وَجَنَّاتٍ أَلْفَافًا|dan kebun-kebun yang lebat?
+78|An-Naba|17|إِنَّ يَوْمَ الْفَصْلِ كَانَ مِيقَاتًا|Sesungguhnya hari Keputusan adalah suatu waktu yang ditetapkan,
+78|An-Naba|18|يَوْمَ يُنفَخُ فِي الصُّورِ فَتَأْتُونَ أَفْوَاجًا|yaitu hari (ketika) sangkakala ditiup lalu kamu datang berkelompok-kelompok,
+78|An-Naba|19|وَفُتِحَتِ السَّمَاءُ فَكَانَتْ أَبْوَابًا|dan langit pun dibuka sehingga terdapat beberapa pintu,
+78|An-Naba|20|وَسُيِّرَتِ الْجِبَالُ فَكَانَتْ سَرَابًا|dan gunung-gunung pun dijalankan maka menjadi fatamorgana.
+78|An-Naba|21|إِنَّ جَهَنَّمَ كَانَتْ مِرْصَادًا|Sesungguhnya neraka Jahanam itu adalah tempat mengintai,
+78|An-Naba|22|لِّلطَّاغِينَ مَآبًا|menjadi tempat kembali bagi orang-orang yang melampaui batas,
+78|An-Naba|23|لَّابِثِينَ فِيهَا أَحْقَابًا|mereka tinggal di dalamnya berabad-abad lamanya,
+78|An-Naba|24|لَّا يَذُوقُونَ فِيهَا بَرْدًا وَلَا شَرَابًا|mereka tidak merasakan kesejukan di dalamnya dan tidak (pula mendapat) minuman,
+78|An-Naba|25|إِلَّا حَمِيمًا وَغَسَّاقًا|kecuali air yang mendidih dan nanah,
+78|An-Naba|26|جَزَاءً وِفَاقًا|sebagai balasan yang setimpal.
+78|An-Naba|27|إِنَّهُمْ كَانُوا لَا يَرْجُونَ حِسَابًا|Sesungguhnya mereka tidak mengharapkan hisab,
+78|An-Naba|28|وَكَذَّبُوا بِآيَاتِنَا كِذَّابًا|dan mereka benar-benar mendustakan ayat-ayat Kami.
+78|An-Naba|29|وَكُلَّ شَيْءٍ أَحْصَيْنَاهُ كِتَابًا|Dan segala sesuatu telah Kami catat dalam suatu kitab.
+78|An-Naba|30|فَذُوقُوا فَلَن نَّزِيدَكُمْ إِلَّا عَذَابًا|Maka rasakanlah! Kami tidak akan menambah kepadamu selain azab.
+78|An-Naba|31|إِنَّ لِلْمُتَّقِينَ مَفَازًا|Sesungguhnya orang-orang yang bertakwa mendapat kemenangan,
+78|An-Naba|32|حَدَائِقَ وَأَعْنَابًا|(yaitu) kebun-kebun dan buah anggur,
+78|An-Naba|33|وَكَوَاعِبَ أَتْرَابًا|dan gadis-gadis remaja yang sebaya,
+78|An-Naba|34|وَكَأْسًا دِهَاقًا|dan gelas-gelas yang penuh (berisi minuman).
+78|An-Naba|35|لَّا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا كِذَّابًا|Di dalamnya mereka tidak mendengar perkataan yang sia-sia dan tidak pula perkataan dusta.
+78|An-Naba|36|جَزَاءً مِّن رَّبِّكَ عَطَاءً حِسَابًا|Sebagai balasan dari Tuhanmu dan pemberian yang cukup banyak,
+78|An-Naba|37|رَّبِّ السَّمَاوَاتِ وَالْأَرْضِ وَمَا بَيْنَهُمَا الرَّحْمَٰنِ|Tuhan (yang memelihara) langit dan bumi serta apa yang ada di antara keduanya; Yang Maha Pengasih. Mereka tidak dapat berbicara dengan Dia.
+78|An-Naba|38|يَوْمَ يَقُومُ الرُّوحُ وَالْمَلَائِكَةُ صَفًّا|Pada hari ketika Roh dan para malaikat berdiri bershaf-shaf, mereka tidak berkata-kata, kecuali siapa yang telah diberi izin kepadanya oleh Tuhan Yang Maha Pengasih; dan dia mengucapkan kata yang benar.
+78|An-Naba|39|ذَٰلِكَ الْيَوْمُ الْحَقُّ|Itulah hari yang pasti terjadi. Maka barang siapa yang menghendaki, niscaya ia menempuh jalan kembali kepada Tuhannya.
+78|An-Naba|40|إِنَّا أَنذَرْنَاكُمْ عَذَابًا قَرِيبًا|Sesungguhnya Kami telah memperingatkan kepadamu (hai orang kafir) siksa yang dekat, pada hari manusia melihat apa yang telah diperbuat oleh kedua tangannya; dan orang kafir berkata,"Alangkah baiknya sekiranya dahulu aku adalah tanah."
+
+79|An-Naziat|1|وَالنَّازِعَاتِ غَرْقًا|Demi (malaikat-malaikat) yang mencabut (nyawa) dengan keras,
+79|An-Naziat|2|وَالنَّاشِطَاتِ نَشْطًا|dan (malaikat-malaikat) yang mencabut (nyawa) dengan lemah lembut,
+79|An-Naziat|3|وَالسَّابِحَاتِ سَبْحًا|dan (malaikat-malaikat) yang turun dari langit dengan cepat,
+79|An-Naziat|4|فَالسَّابِقَاتِ سَبْقًا|dan (malaikat-malaikat) yang mendahului dengan kencang,
+79|An-Naziat|5|فَالْمُدَبِّرَاتِ أَمْرًا|dan (malaikat-malaikat) yang mengatur urusan (dunia).
+79|An-Naziat|6|يَوْمَ تَرْجُفُ الرَّاجِفَةُ|(Sesungguhnya kamu akan dibangkitkan) pada hari ketika tiupan pertama mengguncangkan alam,
+79|An-Naziat|7|تَتْبَعُهَا الرَّادِفَةُ|tiupan pertama itu diiringi oleh tiupan kedua.
+79|An-Naziat|8|قُلُوبٌ يَوْمَئِذٍ وَاجِفَةٌ|Hati manusia pada waktu itu sangat takut,
+79|An-Naziat|9|أَبْصَارُهَا خَاشِعَةٌ|pandangannya tunduk.
+79|An-Naziat|10|يَقُولُونَ أَإِنَّا لَمَرْدُودُونَ فِي الْحَافِرَةِ|(Orang-orang kafir) berkata,"Apakah sesungguhnya kami benar-benar dikembalikan kepada kehidupan semula?
+79|An-Naziat|11|أَإِذَا كُنَّا عِظَامًا نَّخِرَةً|Apakah (akan dibangkitkan juga) apabila kami telah menjadi tulang-belulang yang hancur lumat?"
+79|An-Naziat|12|قَالُوا تِلْكَ إِذًا كَرَّةٌ خَاسِرَةٌ|Mereka berkata,"Kalau demikian, itu adalah suatu pengembalian yang merugikan."
+79|An-Naziat|13|فَإِنَّمَا هِيَ زَجْرَةٌ وَاحِدَةٌ|Sesungguhnya pengembalian itu hanyalah dengan satu kali tiupan saja,
+79|An-Naziat|14|فَإِذَا هُم بِالسَّاهِرَةِ|maka dengan serta merta mereka hidup kembali di permukaan bumi.
+79|An-Naziat|15|هَلْ أَتَاكَ حَدِيثُ مُوسَىٰ|Sudahkah sampai kepadamu (Muhammad) kisah Musa?
+79|An-Naziat|16|إِذْ نَادَاهُ رَبُّهُ بِالْوَادِ الْمُقَدَّسِ طُوًى|Ketika Tuhannya memanggilnya di lembah suci, yaitu Lembah Tuwa,
+79|An-Naziat|17|اذْهَبْ إِلَىٰ فِرْعَوْنَ إِنَّهُ طَغَىٰ|"Pergilah kamu kepada Fir'aun, sesungguhnya dia telah melampaui batas,
+79|An-Naziat|18|فَقُلْ هَل لَّكَ إِلَىٰ أَن تَزَكَّىٰ|dan katakanlah (kepada Fir'aun),'Adakah keinginanmu untuk membersihkan diri (dari kesesatan)?
+79|An-Naziat|19|وَأَهْدِيَكَ إِلَىٰ رَبِّكَ فَتَخْشَىٰ|Dan kamu akan kupimpin ke jalan Tuhanmu agar kamu takut kepada-Nya?'"
+79|An-Naziat|20|فَأَرَاهُ الْآيَةَ الْكُبْرَىٰ|Lalu (Musa) memperlihatkan kepadanya mukjizat yang besar.
+79|An-Naziat|21|فَكَذَّبَ وَعَصَىٰ|Tetapi Fir'aun mendustakan dan mendurhakai.
+79|An-Naziat|22|ثُمَّ أَدْبَرَ يَسْعَىٰ|Kemudian dia berpaling seraya berusaha menantang (Musa).
+79|An-Naziat|23|فَحَشَرَ فَنَادَىٰ|Kemudian dia mengumpulkan (pembesar-pembesarnya) lalu berseru (memanggil kaumnya).
+79|An-Naziat|24|فَقَالَ أَنَا رَبُّكُمُ الْأَعْلَىٰ|(Seraya) berkata,"Akulah tuhanmu yang paling tinggi."
+79|An-Naziat|25|فَأَخَذَهُ اللَّهُ نَكَالَ الْآخِرَةِ وَالْأُولَىٰ|Maka Allah menghukumnya dengan azab di akhirat dan siksaan di dunia.
+79|An-Naziat|26|إِنَّ فِي ذَٰلِكَ لَعِبْرَةً لِّمَن يَخْشَىٰ|Sesungguhnya pada yang demikian itu terdapat pelajaran bagi orang yang takut (kepada Allah).
+79|An-Naziat|27|أَأَنتُمْ أَشَدُّ خَلْقًا أَمِ السَّمَاءُ|Apakah penciptaan kamu yang lebih hebat ataukah langit yang telah dibangun-Nya?
+79|An-Naziat|28|رَفَعَ سَمْكَهَا فَسَوَّاهَا|Dia telah meninggikan bangunannya lalu menyempurnakannya,
+79|An-Naziat|29|وَأَغْطَشَ لَيْلَهَا وَأَخْرَجَ ضُحَاهَا|dan Dia menjadikan malamnya gelap gulita, dan menjadikan siangnya terang benderang.
+79|An-Naziat|30|وَالْأَرْضَ بَعْدَ ذَٰلِكَ دَحَاهَا|Dan bumi sesudah itu dihamparkan-Nya.
+79|An-Naziat|31|أَخْرَجَ مِنْهَا مَاءَهَا وَمَرْعَاهَا|Ia memancarkan daripadanya mata airnya, dan (menumbuhkan) tumbuh-tumbuhannya.
+79|An-Naziat|32|وَالْجِبَالَ أَرْسَاهَا|Dan gunung-gunung dipancangkan-Nya dengan teguh,
+79|An-Naziat|33|مَتَاعًا لَّكُمْ وَلِأَنْعَامِكُمْ|(semua itu) untuk kesenanganmu dan untuk binatang-binatang ternakmu.
+79|An-Naziat|34|فَإِذَا جَاءَتِ الطَّامَّةُ الْكُبْرَىٰ|Maka apabila malapetaka yang sangat besar (hari kiamat) telah datang,
+79|An-Naziat|35|يَوْمَ يَتَذَكَّرُ الْإِنسَانُ مَا سَعَىٰ|pada hari (ketika) manusia teringat akan apa yang telah dikerjakannya,
+79|An-Naziat|36|وَبُرِّزَتِ الْجَحِيمُ لِمَن يَرَىٰ|dan diperlihatkan neraka dengan jelas kepada setiap orang yang melihat,
+79|An-Naziat|37|فَأَمَّا مَن طَغَىٰ|adapun orang yang melampaui batas,
+79|An-Naziat|38|وَآثَرَ الْحَيَاةَ الدُّنْيَا|dan mengutamakan kehidupan dunia,
+79|An-Naziat|39|فَإِنَّ الْجَحِيمَ هِيَ الْمَأْوَىٰ|maka sesungguhnya nerakalah tempat tinggal(nya).
+79|An-Naziat|40|وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِ وَنَهَى النَّفْسَ عَنِ الْهَوَىٰ|Dan adapun orang-orang yang takut kepada kebesaran Tuhannya dan menahan diri dari keinginan hawa nafsunya,
+79|An-Naziat|41|فَإِنَّ الْجَنَّةَ هِيَ الْمَأْوَىٰ|maka sesungguhnya surgalah tempat tinggal(nya).
+79|An-Naziat|42|يَسْأَلُونَكَ عَنِ السَّاعَةِ أَيَّانَ مُرْسَاهَا|Mereka bertanya kepadamu tentang hari kiamat, "Kapankah terjadinya?"
+79|An-Naziat|43|فِيمَ أَنتَ مِن ذِكْرَاهَا|Siapakah kamu (Muhammad) sehingga dapat menyebutkan (waktunya)?
+79|An-Naziat|44|إِلَىٰ رَبِّكَ مُنتَهَاهَا|Kepada Tuhanmulah dikembalikan kesudahannya (ketentuan waktunya).
+79|An-Naziat|45|إِنَّمَا أَنتَ مُنذِرُ مَن يَخْشَاهَا|Kamu hanyalah pemberi peringatan bagi siapa yang takut kepadanya (hari kiamat).
+79|An-Naziat|46|كَأَنَّهُمْ يَوْمَ يَرَوْنَهَا لَمْ يَلْبَثُوا إِلَّا عَشِيَّةً أَوْ ضُحَاهَا|Pada hari mereka melihat hari kiamat itu (karena suasananya begitu mengerikan), seakan-akan mereka tidak tinggal (di dunia) melainkan (sebentar saja) di waktu sore atau pagi hari.
+
+80|Abasa|1|عَبَسَ وَتَوَلَّىٰ|Dia (Muhammad) berwajah masam dan berpaling,
+80|Abasa|2|أَن جَاءَهُ الْأَعْمَىٰ|karena seorang buta telah datang kepadanya.
+80|Abasa|3|وَمَا يُدْرِيكَ لَعَلَّهُ يَزَّكَّىٰ|Tahukah kamu barangkali ia ingin membersihkan dirinya (dari dosa),
+80|Abasa|4|أَوْ يَذَّكَّرُ فَتَنفَعَهُ الذِّكْرَىٰ|atau dia (ingin) mendapatkan pengajaran, lalu pengajaran itu memberi manfaat kepadanya?
+80|Abasa|5|أَمَّا مَنِ اسْتَغْنَىٰ|Adapun orang yang merasa dirinya serba cukup (pembesar-pembesar Quraisy),
+80|Abasa|6|فَأَنتَ لَهُ تَصَدَّىٰ|maka kamu melayaninya.
+80|Abasa|7|وَمَا عَلَيْكَ أَلَّا يَزَّكَّىٰ|Padahal tidak ada (celaan) atasmu kalau dia tidak membersihkan diri (beriman).
+80|Abasa|8|وَأَمَّا مَن جَاءَكَ يَسْعَىٰ|Dan adapun orang yang datang kepadamu dengan bersegera (untuk mendapatkan pengajaran),
+80|Abasa|9|وَهُوَ يَخْشَىٰ|sedang ia takut kepada (Allah),
+80|Abasa|10|فَأَنتَ عَنْهُ تَلَهَّىٰ|maka kamu mengabaikannya.
+80|Abasa|11|كَلَّا إِنَّهَا تَذْكِرَةٌ|Sekali-kali jangan (begitu)! Sesungguhnya ajaran-ajaran Tuhan itu adalah suatu peringatan,
+80|Abasa|12|فَمَن شَاءَ ذَكَرَهُ|maka barang siapa yang menghendaki, tentulah ia memperhatikannya,
+80|Abasa|13|فِي صُحُفٍ مُّكَرَّمَةٍ|di dalam kitab-kitab yang dimuliakan,
+80|Abasa|14|مَّرْفُوعَةٍ مُّطَهَّرَةٍ|yang ditinggikan lagi disucikan,
+80|Abasa|15|بِأَيْدِي سَفَرَةٍ|di tangan para penulis (malaikat),
+80|Abasa|16|كِرَامٍ بَرَرَةٍ|yang mulia lagi berbakti.
+80|Abasa|17|قُتِلَ الْإِنسَانُ مَا أَكْفَرَهُ|Binasalah manusia; alangkah amat sangat kekafirannya?
+80|Abasa|18|مِنْ أَيِّ شَيْءٍ خَلَقَهُ|Dari apakah Allah menciptakannya?
+80|Abasa|19|مِن نُّطْفَةٍ خَلَقَهُ فَقَدَّرَهُ|Dari setetes mani, Allah menciptakannya lalu menentukannya.
+80|Abasa|20|ثُمَّ السَّبِيلَ يَسَّرَهُ|Kemudian Dia memudahkan jalannya.
+80|Abasa|21|ثُمَّ أَمَاتَهُ فَأَقْبَرَهُ|Kemudian Dia mematikannya dan memasukkannya ke dalam kubur.
+80|Abasa|22|ثُمَّ إِذَا شَاءَ أَنشَرَهُ|Kemudian bila Dia menghendaki, Dia membangkitkannya kembali.
+80|Abasa|23|كَلَّا لَمَّا يَقْضِ مَا أَمَرَهُ|Sekali-kali jangan; manusia itu belum melaksanakan apa yang diperintahkan Allah kepadanya.
+80|Abasa|24|فَلْيَنظُرِ الْإِنسَانُ إِلَىٰ طَعَامِهِ|Maka hendaklah manusia itu memperhatikan makanannya.
+80|Abasa|25|أَنَّا صَبَبْنَا الْمَاءَ صَبًّا|Sesungguhnya Kami benar-benar telah mencurahkan air (dari langit),
+80|Abasa|26|ثُمَّ شَقَقْنَا الْأَرْضَ شَقًّا|kemudian Kami belah bumi dengan sebaik-baiknya,
+80|Abasa|27|فَأَنبَتْنَا فِيهَا حَبًّا|lalu Kami tumbuhkan biji-bijian di bumi itu,
+80|Abasa|28|وَعِنَبًا وَقَضْبًا|anggur dan sayur-sayuran,
+80|Abasa|29|وَزَيْتُونًا وَنَخْلًا|zaitun dan pohon kurma,
+80|Abasa|30|وَحَدَائِقَ غُلْبًا|kebun-kebun (yang) lebat,
+80|Abasa|31|وَفَاكِهَةً وَأَبًّا|dan buah-buahan serta rumput-rumputan,
+80|Abasa|32|مَّتَاعًا لَّكُمْ وَلِأَنْعَامِكُمْ|untuk kesenanganmu dan untuk binatang-binatang ternakmu.
+80|Abasa|33|فَإِذَا جَاءَتِ الصَّاخَّةُ|Dan apabila datang suara yang memekakkan (tiupan sangkakala yang kedua),
+80|Abasa|34|يَوْمَ يَفِرُّ الْمَرْءُ مِنْ أَخِيهِ|pada hari ketika manusia lari dari saudaranya,
+80|Abasa|35|وَأُمِّهِ وَأَبِيهِ|dari ibu dan bapaknya,
+80|Abasa|36|وَصَاحِبَتِهِ وَبَنِيهِ|dari istri dan anak-anaknya.
+80|Abasa|37|لِكُلِّ امْرِئٍ مِّنْهُمْ يَوْمَئِذٍ شَأْنٌ يُغْنِيهِ|Setiap orang dari mereka pada hari itu mempunyai urusan yang cukup menyibukkannya.
+80|Abasa|38|وُجُوهٌ يَوْمَئِذٍ مُّسْفِرَةٌ|Banyak muka pada hari itu berseri-seri,
+80|Abasa|39|ضَاحِكَةٌ مُّسْتَبْشِرَةٌ|tertawa dan bergembira ria,
+80|Abasa|40|وَوُجُوهٌ يَوْمَئِذٍ عَلَيْهَا غَبَرَةٌ|dan banyak (pula) muka pada hari itu tertutup debu,
+80|Abasa|41|تَرْهَقُهَا قَتَرَةٌ|dan ditutup lagi oleh kegelapan.
+80|Abasa|42|أُولَٰئِكَ هُمُ الْكَفَرَةُ الْفَجَرَةُ|Mereka itulah orang-orang kafir lagi durhaka.
+
+81|At-Takwir|1|إِذَا الشَّمْسُ كُوِّرَتْ|Apabila matahari digulung,
+81|At-Takwir|2|وَإِذَا النُّجُومُ انكَدَرَتْ|dan apabila bintang-bintang berjatuhan,
+81|At-Takwir|3|وَإِذَا الْجِبَالُ سُيِّرَتْ|dan apabila gunung-gunung dihancurkan,
+81|At-Takwir|4|وَإِذَا الْعِشَارُ عُطِّلَتْ|dan apabila unta-unta yang bunting ditinggalkan (tidak diperdulikan),
+81|At-Takwir|5|وَإِذَا الْوُحُوشُ حُشِرَتْ|dan apabila binatang-binatang liar dikumpulkan,
+81|At-Takwir|6|وَإِذَا الْبِحَارُ سُجِّرَتْ|dan apabila lautan dijadikan meluap,
+81|At-Takwir|7|وَإِذَا النُّفُوسُ زُوِّجَتْ|dan apabila roh-roh dipertemukan (dengan tubuh),
+81|At-Takwir|8|وَإِذَا الْمَوْءُودَةُ سُئِلَتْ|dan apabila bayi-bayi perempuan yang dikubur hidup-hidup ditanya,
+81|At-Takwir|9|بِأَيِّ ذَنبٍ قُتِلَتْ|karena dosa apakah dia dibunuh,
+81|At-Takwir|10|وَإِذَا الصُّحُفُ نُشِرَتْ|dan apabila catatan-catatan (amal perbuatan manusia) dibuka,
+81|At-Takwir|11|وَإِذَا السَّمَاءُ كُشِطَتْ|dan apabila langit dilenyapkan,
+81|At-Takwir|12|وَإِذَا الْجَحِيمُ سُعِّرَتْ|dan apabila neraka Jahim dinyalakan,
+81|At-Takwir|13|وَإِذَا الْجَنَّةُ أُزْلِفَتْ|dan apabila surga didekatkan,
+81|At-Takwir|14|عَلِمَتْ نَفْسٌ مَّا أَحْضَرَتْ|maka tiap-tiap jiwa akan mengetahui apa yang telah dikerjakannya.
+81|At-Takwir|15|فَلَا أُقْسِمُ بِالْخُنَّسِ|Sungguh, Aku bersumpah dengan bintang-bintang,
+81|At-Takwir|16|الْجَوَارِ الْكُنَّسِ|yang beredar dan terbenam,
+81|At-Takwir|17|وَاللَّيْلِ إِذَا عَسْعَسَ|demi malam apabila telah hampir meninggalkan gelapnya,
+81|At-Takwir|18|وَالصُّبْحِ إِذَا تَنَفَّسَ|dan demi subuh apabila fajarnya mulai menyingsing,
+81|At-Takwir|19|إِنَّهُ لَقَوْلُ رَسُولٍ كَرِيمٍ|sesungguhnya Al-Qur'an itu benar-benar firman (Allah yang dibawa oleh) utusan yang mulia (Jibril),
+81|At-Takwir|20|ذِي قُوَّةٍ عِندَ ذِي الْعَرْشِ مَكِينٍ|yang mempunyai kekuatan, yang mempunyai kedudukan tinggi di sisi Allah yang mempunyai 'Arsy,
+81|At-Takwir|21|مُّطَاعٍ ثَمَّ أَمِينٍ|yang ditaati di sana (di alam malaikat) lagi dipercaya.
+81|At-Takwir|22|وَمَا صَاحِبُكُم بِمَجْنُونٍ|Dan temanmu (Muhammad) itu bukanlah sekali-kali orang yang gila.
+81|At-Takwir|23|وَلَقَدْ رَآهُ بِالْأُفُقِ الْمُبِينِ|Dan sesungguhnya Muhammad itu melihat Jibril di ufuk yang terang.
+81|At-Takwir|24|وَمَا هُوَ عَلَى الْغَيْبِ بِضَنِينٍ|Dan dia (Muhammad) bukanlah orang yang bakhil untuk menerangkan yang gaib.
+81|At-Takwir|25|وَمَا هُوَ بِقَوْلِ شَيْطَانٍ رَّجِيمٍ|Dan Al-Qur'an itu bukanlah perkataan setan yang terkutuk.
+81|At-Takwir|26|فَأَيْنَ تَذْهَبُونَ|Maka ke manakah kamu akan pergi?
+81|At-Takwir|27|إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَالَمِينَ|Al-Qur'an itu tiada lain hanyalah peringatan bagi semesta alam,
+81|At-Takwir|28|لِمَن شَاءَ مِنكُمْ أَن يَسْتَقِيمَ|bagi siapa di antara kamu yang menghendaki menempuh jalan yang lurus.
+81|At-Takwir|29|وَمَا تَشَاءُونَ إِلَّا أَن يَشَاءَ اللَّهُ رَبُّ الْعَالَمِينَ|Dan kamu tidak dapat menghendaki (menempuh jalan itu) kecuali apabila dikehendaki Allah, Tuhan semesta alam.
+
+82|Al-Infitar|1|إِذَا السَّمَاءُ انفَطَرَتْ|Apabila langit terbelah,
+82|Al-Infitar|2|وَإِذَا الْكَوَاكِبُ انتَثَرَتْ|dan apabila bintang-bintang jatuh berserakan,
+82|Al-Infitar|3|وَإِذَا الْبِحَارُ فُجِّرَتْ|dan apabila lautan dijadikan meluap,
+82|Al-Infitar|4|وَإِذَا الْقُبُورُ بُعْثِرَتْ|dan apabila kuburan-kuburan dibongkar,
+82|Al-Infitar|5|عَلِمَتْ نَفْسٌ مَّا قَدَّمَتْ وَأَخَّرَتْ|maka tiap-tiap jiwa akan mengetahui apa yang telah dikerjakan dan yang dilalaikannya.
+82|Al-Infitar|6|يَا أَيُّهَا الْإِنسَانُ مَا غَرَّكَ بِرَبِّكَ الْكَرِيمِ|Hai manusia, apakah yang telah memperdayakan kamu (berbuat durhaka) terhadap Tuhanmu Yang Maha Pemurah?
+82|Al-Infitar|7|الَّذِي خَلَقَكَ فَسَوَّاكَ فَعَدَلَكَ|Yang telah menciptakan kamu lalu menyempurnakan kejadianmu dan menjadikan (susunan tubuh)mu seimbang,
+82|Al-Infitar|8|فِي أَيِّ صُورَةٍ مَّا شَاءَ رَكَّبَكَ|dalam bentuk apa saja yang Dia kehendaki, Dia menyusun tubuhmu.
+82|Al-Infitar|9|كَلَّا بَلْ تُكَذِّبُونَ بِالدِّينِ|Bukan hanya durhaka saja, bahkan kamu mendustakan hari pembalasan.
+82|Al-Infitar|10|وَإِنَّ عَلَيْكُمْ لَحَافِظِينَ|Padahal sesungguhnya bagi kamu ada (malaikat-malaikat) yang mengawasi (pekerjaanmu),
+82|Al-Infitar|11|كِرَامًا كَاتِبِينَ|yang mulia (di sisi Allah) dan mencatat (pekerjaan-pekerjaanmu itu),
+82|Al-Infitar|12|يَعْلَمُونَ مَا تَفْعَلُونَ|mereka mengetahui apa yang kamu kerjakan.
+82|Al-Infitar|13|إِنَّ الْأَبْرَارَ لَفِي نَعِيمٍ|Sesungguhnya orang-orang yang banyak berbakti benar-benar berada dalam surga yang penuh kenikmatan,
+82|Al-Infitar|14|وَإِنَّ الْفُجَّارَ لَفِي جَحِيمٍ|dan sesungguhnya orang-orang yang durhaka benar-benar berada dalam neraka.
+82|Al-Infitar|15|يَصْلَوْنَهَا يَوْمَ الدِّينِ|Mereka masuk ke dalamnya pada hari pembalasan.
+82|Al-Infitar|16|وَمَا هُمْ عَنْهَا بِغَائِبِينَ|Dan mereka sekali-kali tidak dapat keluar dari neraka itu.
+82|Al-Infitar|17|وَمَا أَدْرَاكَ مَا يَوْمُ الدِّينِ|Tahukah kamu apakah hari pembalasan itu?
+82|Al-Infitar|18|ثُمَّ مَا أَدْرَاكَ مَا يَوْمُ الدِّينِ|Sekali lagi, tahukah kamu apakah hari pembalasan itu?
+82|Al-Infitar|19|يَوْمَ لَا تَمْلِكُ نَفْسٌ لِّنَفْسٍ شَيْئًا|(Yaitu) hari (ketika) seseorang tidak berdaya sedikit pun untuk menolong orang lain. Dan segala urusan pada hari itu dalam kekuasaan Allah.
+
+83|Al-Mutaffifin|1|وَيْلٌ لِّلْمُطَفِّفِينَ|Kecelakaan besarlah bagi orang-orang yang curang,
+83|Al-Mutaffifin|2|الَّذِينَ إِذَا اكْتَالُوا عَلَى النَّاسِ يَسْتَوْفُونَ|(yaitu) orang-orang yang apabila menerima takaran dari orang lain mereka minta dipenuhi,
+83|Al-Mutaffifin|3|وَإِذَا كَالُوهُمْ أَو وَّزَنُوهُمْ يُخْسِرُونَ|dan apabila mereka menakar atau menimbang untuk orang lain, mereka mengurangi.
+83|Al-Mutaffifin|4|أَلَا يَظُنُّ أُولَٰئِكَ أَنَّهُم مَّبْعُوثُونَ|Tidakkah orang-orang itu menyangka, bahwa sesungguhnya mereka akan dibangkitkan,
+83|Al-Mutaffifin|5|لِيَوْمٍ عَظِيمٍ|pada suatu hari yang besar,
+83|Al-Mutaffifin|6|يَوْمَ يَقُومُ النَّاسُ لِرَبِّ الْعَالَمِينَ|(yaitu) hari (ketika) manusia berdiri menghadap Tuhan semesta alam?
+83|Al-Mutaffifin|7|كَلَّا إِنَّ كِتَابَ الْفُجَّارِ لَفِي سِجِّينٍ|Sekali-kali jangan curang, karena sesungguhnya kitab orang yang durhaka tersimpan dalam Sijjin.
+83|Al-Mutaffifin|8|وَمَا أَدْرَاكَ مَا سِجِّينٌ|Tahukah kamu apakah Sijjin itu?
+83|Al-Mutaffifin|9|كِتَابٌ مَّرْقُومٌ|(Ialah) kitab yang bertulis.
+83|Al-Mutaffifin|10|وَيْلٌ يَوْمَئِذٍ لِّلْمُكَذِّبِينَ|Kecelakaan yang besarlah pada hari itu bagi orang-orang yang mendustakan,
+83|Al-Mutaffifin|11|الَّذِينَ يُكَذِّبُونَ بِيَوْمِ الدِّينِ|(yaitu) orang-orang yang mendustakan hari pembalasan.
+83|Al-Mutaffifin|12|وَمَا يُكَذِّبُ بِهِ إِلَّا كُلُّ مُعْتَدٍ أَثِيمٍ|Dan yang mendustakan hari pembalasan itu hanyalah setiap orang yang melampaui batas lagi berdosa,
+83|Al-Mutaffifin|13|إِذَا تُتْلَىٰ عَلَيْهِ آيَاتُنَا قَالَ أَسَاطِيرُ الْأَوَّلِينَ|yang apabila dibacakan kepadanya ayat-ayat Kami, ia berkata,"Itu adalah dongengan orang-orang yang dahulu."
+83|Al-Mutaffifin|14|كَلَّا بَلْ رَانَ عَلَىٰ قُلُوبِهِم مَّا كَانُوا يَكْسِبُونَ|Sekali-kali tidak (demikian), sebenarnya apa yang selalu mereka usahakan itu menutupi hati mereka.
+83|Al-Mutaffifin|15|كَلَّا إِنَّهُمْ عَن رَّبِّهِمْ يَوْمَئِذٍ لَّمَحْجُوبُونَ|Sekali-kali tidak, sesungguhnya mereka pada hari itu benar-benar terhalang dari (melihat) Tuhan mereka.
+83|Al-Mutaffifin|16|ثُمَّ إِنَّهُمْ لَصَالُوا الْجَحِيمِ|Kemudian, sesungguhnya mereka benar-benar masuk neraka.
+83|Al-Mutaffifin|17|ثُمَّ يُقَالُ هَٰذَا الَّذِي كُنتُم بِهِ تُكَذِّبُونَ|Kemudian, dikatakan (kepada mereka),"Inilah azab yang dahulu selalu kamu dustakan."
+83|Al-Mutaffifin|18|كَلَّا إِنَّ كِتَابَ الْأَبْرَارِ لَفِي عِلِّيِّينَ|Sekali-kali tidak, sesungguhnya kitab orang-orang yang berbakti itu (tersimpan) dalam 'Illiyyin.
+83|Al-Mutaffifin|19|وَمَا أَدْرَاكَ مَا عِلِّيُّونَ|Tahukah kamu apakah 'Illiyyin itu?
+83|Al-Mutaffifin|20|كِتَابٌ مَّرْقُومٌ|(Ialah) kitab yang bertulis,
+83|Al-Mutaffifin|21|يَشْهَدُهُ الْمُقَرَّبُونَ|yang disaksikan oleh malaikat-malaikat yang didekatkan (kepada Allah).
+83|Al-Mutaffifin|22|إِنَّ الْأَبْرَارَ لَفِي نَعِيمٍ|Sesungguhnya orang-orang yang berbuat kebajikan itu benar-benar berada dalam kenikmatan yang besar (surga),
+83|Al-Mutaffifin|23|عَلَى الْأَرَائِكِ يَنظُرُونَ|mereka (duduk) di atas dipan-dipan sambil memandang.
+83|Al-Mutaffifin|24|تَعْرِفُ فِي وُجُوهِهِمْ نَضْرَةَ النَّعِيمِ|Kamu dapat mengetahui dari wajah mereka kesenangan mereka yang penuh kenikmatan.
+83|Al-Mutaffifin|25|يُسْقَوْنَ مِن رَّحِيقٍ مَّخْتُومٍ|Mereka diberi minum dari khamar murni yang dilak (tempatnya),
+83|Al-Mutaffifin|26|خِتَامُهُ مِسْكٌ وَفِي ذَٰلِكَ فَلْيَتَنَافَسِ الْمُتَنَافِسُونَ|laknya dari kesturi; dan untuk yang demikian itu hendaknya orang berlomba-lomba.
+83|Al-Mutaffifin|27|وَمِزَاجُهُ مِن تَسْنِيمٍ|Dan campurannya dari Tasnim,
+83|Al-Mutaffifin|28|عَيْنًا يَشْرَبُ بِهَا الْمُقَرَّبُونَ|(yaitu) mata air yang minum daripadanya orang-orang yang didekatkan kepada Allah.
+83|Al-Mutaffifin|29|إِنَّ الَّذِينَ أَجْرَمُوا كَانُوا مِنَ الَّذِينَ آمَنُوا يَضْحَكُونَ|Sesungguhnya orang-orang yang berdosa, adalah mereka yang dahulunya (di dunia) menertawakan orang-orang yang beriman.
+83|Al-Mutaffifin|30|وَإِذَا مَرُّوا بِهِمْ يَتَغَامَزُونَ|Dan apabila orang-orang yang beriman lalu di hadapan mereka, mereka saling mengedip-ngedipkan matanya.
+83|Al-Mutaffifin|31|وَإِذَا انقَلَبُوا إِلَىٰ أَهْلِهِمُ انقَلَبُوا فَكِهِينَ|Dan apabila orang-orang yang berdosa itu kembali kepada kaumnya, mereka kembali dengan gembira.
+83|Al-Mutaffifin|32|وَإِذَا رَأَوْهُمْ قَالُوا إِنَّ هَٰؤُلَاءِ لَضَالُّونَ|Dan apabila mereka melihat orang-orang mukmin, mereka mengatakan,"Sesungguhnya mereka itu benar-benar orang-orang yang sesat,"
+83|Al-Mutaffifin|33|وَمَا أُرْسِلُوا عَلَيْهِمْ حَافِظِينَ|padahal orang-orang yang berdosa itu tidak dikirim untuk penjaga bagi orang-orang mukmin.
+83|Al-Mutaffifin|34|فَالْيَوْمَ الَّذِينَ آمَنُوا مِنَ الْكُفَّارِ يَضْحَكُونَ|Maka pada hari ini, orang-orang yang beriman menertawakan orang-orang kafir,
+83|Al-Mutaffifin|35|عَلَى الْأَرَائِكِ يَنظُرُونَ|mereka (duduk) di atas dipan-dipan sambil memandang.
+83|Al-Mutaffifin|36|هَلْ ثُوِّبَ الْكُفَّارُ مَا كَانُوا يَفْعَلُونَ|Sesungguhnya orang-orang kafir telah diberi ganjaran terhadap apa yang dahulu mereka kerjakan.
+
+84|Al-Inshiqaq|1|إِذَا السَّمَاءُ انشَقَّتْ|Apabila langit terbelah,
+84|Al-Inshiqaq|2|وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ|dan patuh kepada Tuhannya, dan sudah semestinya langit itu patuh,
+84|Al-Inshiqaq|3|وَإِذَا الْأَرْضُ مُدَّتْ|dan apabila bumi diratakan,
+84|Al-Inshiqaq|4|وَأَلْقَتْ مَا فِيهَا وَتَخَلَّتْ|dan dilemparkan apa yang ada di dalamnya dan menjadi kosong,
+84|Al-Inshiqaq|5|وَأَذِنَتْ لِرَبِّهَا وَحُقَّتْ|dan patuh kepada Tuhannya, dan sudah semestinya bumi itu patuh, (pada waktu itu manusia akan mengetahui akibat perbuatannya).
+84|Al-Inshiqaq|6|يَا أَيُّهَا الْإِنسَانُ إِنَّكَ كَادِحٌ إِلَىٰ رَبِّكَ كَدْحًا فَمُلَاقِيهِ|Hai manusia, sesungguhnya kamu telah bekerja keras menuju Tuhanmu, maka pasti kamu akan menemui-Nya.
+84|Al-Inshiqaq|7|فَأَمَّا مَنْ أُوتِيَ كِتَابَهُ بِيَمِينِهِ|Adapun orang yang diberikan kitabnya dari sebelah kanannya,
+84|Al-Inshiqaq|8|فَسَوْفَ يُحَاسَبُ حِسَابًا يَسِيرًا|maka dia akan diperiksa dengan pemeriksaan yang mudah,
+84|Al-Inshiqaq|9|وَيَنقَلِبُ إِلَىٰ أَهْلِهِ مَسْرُورًا|dan dia akan kembali kepada kaumnya (yang sama-sama beriman) dengan gembira.
+84|Al-Inshiqaq|10|وَأَمَّا مَنْ أُوتِيَ كِتَابَهُ وَرَاءَ ظَهْرِهِ|Adapun orang yang diberikan kitabnya dari belakang,
+84|Al-Inshiqaq|11|فَسَوْفَ يَدْعُو ثُبُورًا|maka dia akan berteriak,"Celakalah aku."
+84|Al-Inshiqaq|12|وَيَصْلَىٰ سَعِيرًا|Dan dia akan masuk ke dalam api yang menyala-nyala (neraka).
+84|Al-Inshiqaq|13|إِنَّهُ كَانَ فِي أَهْلِهِ مَسْرُورًا|Sesungguhnya dia dahulu (di dunia) bergembira di kalangan kaumnya (yang sama-sama kafir).
+84|Al-Inshiqaq|14|إِنَّهُ ظَنَّ أَن لَّن يَحُورَ|Sesungguhnya dia menyangka bahwa dia sekali-kali tidak akan kembali (kepada Tuhannya).
+84|Al-Inshiqaq|15|بَلَىٰ إِنَّ رَبَّهُ كَانَ بِهِ بَصِيرًا|(Bukan demikian), yang benar, sesungguhnya Tuhannya selalu melihatnya.
+84|Al-Inshiqaq|16|فَلَا أُقْسِمُ بِالشَّفَقِ|Maka sesungguhnya Aku bersumpah dengan cahaya merah di waktu senja,
+84|Al-Inshiqaq|17|وَاللَّيْلِ وَمَا وَسَقَ|dan dengan malam dan apa yang diselubunginya,
+84|Al-Inshiqaq|18|وَالْقَمَرِ إِذَا اتَّسَقَ|dan dengan bulan apabila jadi purnama,
+84|Al-Inshiqaq|19|لَتَرْكَبُنَّ طَبَقًا عَن طَبَقٍ|sesungguhnya kamu melalui tingkat demi tingkat (dalam kehidupan).
+84|Al-Inshiqaq|20|فَمَا لَهُمْ لَا يُؤْمِنُونَ|Mengapa mereka tidak mau beriman?
+84|Al-Inshiqaq|21|وَإِذَا قُرِئَ عَلَيْهِمُ الْقُرْآنُ لَا يَسْجُدُونَ|Dan apabila Al-Qur'an dibacakan kepada mereka, mereka tidak mau bersujud.
+84|Al-Inshiqaq|22|بَلِ الَّذِينَ كَفَرُوا يُكَذِّبُونَ|Bahkan orang-orang kafir itu mendustakan(nya).
+84|Al-Inshiqaq|23|وَاللَّهُ أَعْلَمُ بِمَا يُوعُونَ|Padahal Allah mengetahui apa yang mereka sembunyikan (dalam hati mereka).
+84|Al-Inshiqaq|24|فَبَشِّرْهُم بِعَذَابٍ أَلِيمٍ|Maka beri kabar gembiralah mereka dengan azab yang pedih.
+84|Al-Inshiqaq|25|إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ لَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ|Tetapi orang-orang yang beriman dan beramal saleh, bagi mereka pahala yang tiada putus-putusnya.
+
+85|Al-Buruj|1|وَالسَّمَاءِ ذَاتِ الْبُرُوجِ|Demi langit yang mempunyai gugusan bintang,
+85|Al-Buruj|2|وَالْيَوْمِ الْمَوْعُودِ|dan demi hari yang dijanjikan,
+85|Al-Buruj|3|وَشَاهِدٍ وَمَشْهُودٍ|dan demi yang menyaksikan dan yang disaksikan.
+85|Al-Buruj|4|قُتِلَ أَصْحَابُ الْأُخْدُودِ|Binasalah orang-orang yang membuat parit,
+85|Al-Buruj|5|النَّارِ ذَاتِ الْوَقُودِ|yang berapi (dinyalakan dengan) kayu bakar,
+85|Al-Buruj|6|إِذْ هُمْ عَلَيْهَا قُعُودٌ|ketika mereka duduk di sekitarnya,
+85|Al-Buruj|7|وَهُمْ عَلَىٰ مَا يَفْعَلُونَ بِالْمُؤْمِنِينَ شُهُودٌ|sedang mereka menyaksikan apa yang mereka perbuat terhadap orang-orang yang beriman.
+85|Al-Buruj|8|وَمَا نَقَمُوا مِنْهُمْ إِلَّا أَن يُؤْمِنُوا بِاللَّهِ الْعَزِيزِ الْحَمِيدِ|Dan mereka tidak menyiksa orang-orang mukmin itu melainkan karena orang-orang mukmin itu beriman kepada Allah Yang Maha Perkasa lagi Maha Terpuji.
+85|Al-Buruj|9|الَّذِي لَهُ مُلْكُ السَّمَاوَاتِ وَالْأَرْضِ|Yang mempunyai kerajaan langit dan bumi; dan Allah Maha Menyaksikan segala sesuatu.
+85|Al-Buruj|10|إِنَّ الَّذِينَ فَتَنُوا الْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ|Sesungguhnya orang-orang yang mendatangkan cobaan kepada orang-orang yang mukmin laki-laki dan perempuan kemudian mereka tidak bertobat, maka bagi mereka azab Jahanam dan bagi mereka azab (neraka) yang membakar.
+85|Al-Buruj|11|إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ|Sesungguhnya orang-orang yang beriman dan mengerjakan amal-amal yang saleh bagi mereka surga yang mengalir di bawahnya sungai-sungai; itulah keberuntungan yang besar.
+85|Al-Buruj|12|إِنَّ بَطْشَ رَبِّكَ لَشَدِيدٌ|Sesungguhnya azab Tuhanmu benar-benar keras.
+85|Al-Buruj|13|إِنَّهُ هُوَ يُبْدِئُ وَيُعِيدُ|Sesungguhnya Dialah Yang menciptakan (makhluk) dari permulaan dan menghidupkannya (kembali).
+85|Al-Buruj|14|وَهُوَ الْغَفُورُ الْوَدُودُ|Dialah Yang Maha Pengampun lagi Maha Pengasih,
+85|Al-Buruj|15|ذُو الْعَرْشِ الْمَجِيدُ|yang mempunyai 'Arsy, lagi Maha Mulia,
+85|Al-Buruj|16|فَعَّالٌ لِّمَا يُرِيدُ|Maha Kuasa berbuat apa yang dikehendaki-Nya.
+85|Al-Buruj|17|هَلْ أَتَاكَ حَدِيثُ الْجُنُودِ|Sudahkah datang kepadamu berita kaum-kaum penentang (kebenaran),
+85|Al-Buruj|18|فِرْعَوْنَ وَثَمُودَ|(yaitu kaum) Fir'aun dan (kaum) Tsamud?
+85|Al-Buruj|19|بَلِ الَّذِينَ كَفَرُوا فِي تَكْذِيبٍ|Sesungguhnya orang-orang kafir selalu mendustakan,
+85|Al-Buruj|20|وَاللَّهُ مِن وَرَائِهِم مُّحِيطٌ|padahal Allah mengepung mereka dari belakang mereka.
+85|Al-Buruj|21|بَلْ هُوَ قُرْآنٌ مَّجِيدٌ|Bahkan yang didustakan mereka itu ialah Al-Qur'an yang mulia,
+85|Al-Buruj|22|فِي لَوْحٍ مَّحْفُوظٍ|yang (tersimpan) dalam Lauh Mahfuzh.
+
+86|At-Tariq|1|وَالسَّمَاءِ وَالطَّارِقِ|Demi langit dan yang datang pada malam hari,
+86|At-Tariq|2|وَمَا أَدْرَاكَ مَا الطَّارِقُ|tahukah kamu apakah yang datang pada malam hari itu?
+86|At-Tariq|3|النَّجْمُ الثَّاقِبُ|(yaitu) bintang yang cahayanya menembus,
+86|At-Tariq|4|إِن كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌ|tidak ada suatu jiwa pun (diri manusia) melainkan ada penjaganya.
+86|At-Tariq|5|فَلْيَنظُرِ الْإِنسَانُ مِمَّ خُلِقَ|Maka hendaklah manusia memperhatikan dari apakah dia diciptakan?
+86|At-Tariq|6|خُلِقَ مِن مَّاءٍ دَافِقٍ|Dia diciptakan dari air yang dipancarkan,
+86|At-Tariq|7|يَخْرُجُ مِن بَيْنِ الصُّلْبِ وَالتَّرَائِبِ|yang keluar dari antara tulang sulbi laki-laki dan tulang dada perempuan.
+86|At-Tariq|8|إِنَّهُ عَلَىٰ رَجْعِهِ لَقَادِرٌ|Sesungguhnya Allah benar-benar Kuasa untuk mengembalikannya (hidup sesudah mati).
+86|At-Tariq|9|يَوْمَ تُبْلَى السَّرَائِرُ|Pada hari ditampakkan segala rahasia,
+86|At-Tariq|10|فَمَا لَهُ مِن قُوَّةٍ وَلَا نَاصِرٍ|maka manusia sekali-kali tidak mempunyai suatu kekuatan pun dan tidak (pula) seorang penolong.
+86|At-Tariq|11|وَالسَّمَاءِ ذَاتِ الرَّجْعِ|Demi langit yang mengandung hujan,
+86|At-Tariq|12|وَالْأَرْضِ ذَاتِ الصَّدْعِ|dan bumi yang mempunyai tumbuh-tumbuhan,
+86|At-Tariq|13|إِنَّهُ لَقَوْلٌ فَصْلٌ|sesungguhnya Al-Qur'an itu benar-benar firman yang memisahkan antara yang hak dan yang batil,
+86|At-Tariq|14|وَمَا هُوَ بِالْهَزْلِ|dan sekali-kali bukanlah ia senda gurau.
+86|At-Tariq|15|إِنَّهُمْ يَكِيدُونَ كَيْدًا|Sesungguhnya mereka selalu membuat tipu daya,
+86|At-Tariq|16|وَأَكِيدُ كَيْدًا|dan Aku pun membuat tipu daya (terhadap mereka).
+86|At-Tariq|17|فَمَهِّلِ الْكَافِرِينَ أَمْهِلْهُمْ رُوَيْدًا|Karena itu beri tangguhlah orang-orang kafir itu yaitu beri tangguhlah mereka itu barang sebentar.
+
+87|Al-Ala|1|سَبِّحِ اسْمَ رَبِّكَ الْأَعْلَى|Sucikanlah nama Tuhanmu Yang Maha Tinggi,
+87|Al-Ala|2|الَّذِي خَلَقَ فَسَوَّىٰ|yang menciptakan, dan menyempurnakan (penciptaan-Nya),
+87|Al-Ala|3|وَالَّذِي قَدَّرَ فَهَدَىٰ|dan yang menentukan kadar (masing-masing) dan memberi petunjuk,
+87|Al-Ala|4|وَالَّذِي أَخْرَجَ الْمَرْعَىٰ|dan yang menumbuhkan rumput-rumputan,
+87|Al-Ala|5|فَجَعَلَهُ غُثَاءً أَحْوَىٰ|lalu dijadikan-Nya rumput-rumput itu kering kehitam-hitaman.
+87|Al-Ala|6|سَنُقْرِئُكَ فَلَا تَنسَىٰ|Kami akan membacakan (Al-Qur'an) kepadamu (Muhammad) maka kamu tidak akan lupa,
+87|Al-Ala|7|إِلَّا مَا شَاءَ اللَّهُ|kecuali kalau Allah menghendaki. Sesungguhnya Dia mengetahui yang terang dan yang tersembunyi.
+87|Al-Ala|8|وَنُيَسِّرُكَ لِلْيُسْرَىٰ|Dan Kami akan memberi kamu taufik ke jalan yang mudah.
+87|Al-Ala|9|فَذَكِّرْ إِن نَّفَعَتِ الذِّكْرَىٰ|Oleh sebab itu berikanlah peringatan karena peringatan itu bermanfaat,
+87|Al-Ala|10|سَيَذَّكَّرُ مَن يَخْشَىٰ|orang yang takut (kepada Allah) akan mendapat pelajaran,
+87|Al-Ala|11|وَيَتَجَنَّبُهَا الْأَشْقَى|dan orang-orang yang celaka (kafir) akan menjauhinya.
+87|Al-Ala|12|الَّذِي يَصْلَى النَّارَ الْكُبْرَىٰ|(Yaitu) orang yang akan memasuki api yang besar (neraka).
+87|Al-Ala|13|ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ|Kemudian dia tidak akan mati di dalamnya dan tidak (pula) hidup.
+87|Al-Ala|14|قَدْ أَفْلَحَ مَن تَزَكَّىٰ|Sesungguhnya beruntunglah orang yang membersihkan diri (dengan beriman),
+87|Al-Ala|15|وَذَكَرَ اسْمَ رَبِّهِ فَصَلَّىٰ|dan dia ingat nama Tuhannya, lalu dia salat.
+87|Al-Ala|16|بَلْ تُؤْثِرُونَ الْحَيَاةَ الدُّنْيَا|Tetapi kamu (orang-orang kafir) memilih kehidupan duniawi.
+87|Al-Ala|17|وَالْآخِرَةُ خَيْرٌ وَأَبْقَىٰ|Sedang kehidupan akhirat adalah lebih baik dan lebih kekal.
+87|Al-Ala|18|إِنَّ هَٰذَا لَفِي الصُّحُفِ الْأُولَىٰ|Sesungguhnya ini benar-benar terdapat dalam kitab-kitab yang dahulu,
+87|Al-Ala|19|صُحُفِ إِبْرَاهِيمَ وَمُوسَىٰ|(yaitu) Kitab-kitab Ibrahim dan Musa.
+
+88|Al-Ghashiyah|1|هَلْ أَتَاكَ حَدِيثُ الْغَاشِيَةِ|Sudahkah datang kepadamu berita (tentang) hari pembalasan?
+88|Al-Ghashiyah|2|وُجُوهٌ يَوْمَئِذٍ خَاشِعَةٌ|Banyak muka pada hari itu tunduk terhina,
+88|Al-Ghashiyah|3|عَامِلَةٌ نَّاصِبَةٌ|bekerja keras lagi kepayahan,
+88|Al-Ghashiyah|4|تَصْلَىٰ نَارًا حَامِيَةً|memasuki api yang sangat panas (neraka),
+88|Al-Ghashiyah|5|تُسْقَىٰ مِنْ عَيْنٍ آنِيَةٍ|diberi minum (dengan air) dari sumber yang sangat panas.
+88|Al-Ghashiyah|6|لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ضَرِيعٍ|Mereka tiada memperoleh makanan selain dari pohon yang berduri,
+88|Al-Ghashiyah|7|لَّا يُسْمِنُ وَلَا يُغْنِي مِن جُوعٍ|yang tidak menggemukkan dan tidak pula menghilangkan lapar.
+88|Al-Ghashiyah|8|وُجُوهٌ يَوْمَئِذٍ نَّاعِمَةٌ|Banyak muka pada hari itu berseri-seri,
+88|Al-Ghashiyah|9|لِّسَعْيِهَا رَاضِيَةٌ|merasa senang karena usahanya,
+88|Al-Ghashiyah|10|فِي جَنَّةٍ عَالِيَةٍ|dalam surga yang tinggi,
+88|Al-Ghashiyah|11|لَّا تَسْمَعُ فِيهَا لَاغِيَةً|tidak kamu dengar di dalamnya perkataan yang tidak berguna.
+88|Al-Ghashiyah|12|فِيهَا عَيْنٌ جَارِيَةٌ|Di dalamnya ada mata air yang mengalir.
+88|Al-Ghashiyah|13|فِيهَا سُرُرٌ مَّرْفُوعَةٌ|Di dalamnya ada tahta-tahta yang ditinggikan,
+88|Al-Ghashiyah|14|وَأَكْوَابٌ مَّوْضُوعَةٌ|dan gelas-gelas yang terletak (di dekatnya),
+88|Al-Ghashiyah|15|وَنَمَارِقُ مَصْفُوفَةٌ|dan bantal-bantal sandaran yang tersusun,
+88|Al-Ghashiyah|16|وَزَرَابِيُّ مَبْثُوثَةٌ|dan permadani-permadani yang terhampar.
+88|Al-Ghashiyah|17|أَفَلَا يَنظُرُونَ إِلَى الْإِبِلِ كَيْفَ خُلِقَتْ|Maka apakah mereka tidak memperhatikan unta bagaimana dia diciptakan?
+88|Al-Ghashiyah|18|وَإِلَى السَّمَاءِ كَيْفَ رُفِعَتْ|Dan langit, bagaimana ia ditinggikan?
+88|Al-Ghashiyah|19|وَإِلَى الْجِبَالِ كَيْفَ نُسِبَتْ|Dan gunung-gunung bagaimana ia ditegakkan?
+88|Al-Ghashiyah|20|وَإِلَى الْأَرْضِ كَيْفَ سُطِحَتْ|Dan bumi bagaimana ia dihamparkan?
+88|Al-Ghashiyah|21|فَذَكِّرْ إِنَّمَا أَنتَ مُذَكِّرٌ|Maka berilah peringatan, karena sesungguhnya kamu hanyalah orang yang memberi peringatan.
+88|Al-Ghashiyah|22|لَّسْتَ عَلَيْهِم بِمُصَيْطِرٍ|Kamu bukanlah orang yang berkuasa atas mereka,
+88|Al-Ghashiyah|23|إِلَّا مَن تَوَلَّىٰ وَكَفَرَ|tetapi orang yang berpaling dan kafir,
+88|Al-Ghashiyah|24|فَيُعَذِّبُهُ اللَّهُ الْعَذَابَ الْأَكْبَرَ|maka Allah akan mengazabnya dengan azab yang besar.
+88|Al-Ghashiyah|25|إِنَّ إِلَيْنَا إِيَابَهُمْ|Sesungguhnya kepada Kami-lah kembali mereka,
+88|Al-Ghashiyah|26|ثُمَّ إِنَّ عَلَيْنَا حِسَابَهُمْ|kemudian sesungguhnya kewajiban Kami-lah menghisab mereka.
+
+89|Al-Fajr|1|وَالْفَجْرِ|Demi fajar,
+89|Al-Fajr|2|وَلَيَالٍ عَشْرٍ|dan malam yang sepuluh,
+89|Al-Fajr|3|وَالشَّفْعِ وَالْوَتْرِ|dan yang genap dan yang ganjil,
+89|Al-Fajr|4|وَاللَّيْلِ إِذَا يَسْرِ|dan malam bila berlalu.
+89|Al-Fajr|5|هَلْ فِي ذَٰلِكَ قَسَمٌ لِّذِي حِجْرٍ|Pada yang demikian itu terdapat sumpah (yang dapat diterima) oleh orang-orang yang berakal.
+89|Al-Fajr|6|أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِعَادٍ|Apakah kamu tidak memperhatikan bagaimana Tuhanmu berbuat terhadap kaum 'Ad?
+89|Al-Fajr|7|إِرَمَ ذَاتِ الْعِمَادِ|(yaitu) penduduk Iram yang mempunyai bangunan-bangunan yang tinggi,
+89|Al-Fajr|8|الَّتِي لَمْ يُخْلَقْ مِثْلُهَا فِي الْبِلَادِ|yang belum pernah dibangun (suatu kota) seperti itu, di negeri-negeri lain,
+89|Al-Fajr|9|وَثَمُودَ الَّذِينَ جَابُوا الصَّخْرَ بِالْوَادِ|dan kaum Tsamud yang memotong batu-batu besar di lembah,
+89|Al-Fajr|10|وَفِرْعَوْنَ ذِي الْأَوْتَادِ|dan Fir'aun yang mempunyai pasak-pasak (tentara yang banyak),
+89|Al-Fajr|11|الَّذِينَ طَغَوْا فِي الْبِلَادِ|yang berbuat sewenang-wenang dalam negeri,
+89|Al-Fajr|12|فَأَكْثَرُوا فِيهَا الْفَسَادَ|lalu mereka berbuat banyak kerusakan dalam negeri itu,
+89|Al-Fajr|13|فَصَبَّ عَلَيْهِمْ رَبُّكَ سَوْطَ عَذَابٍ|karena itu Tuhanmu menimpakan kepada mereka cemeti azab,
+89|Al-Fajr|14|إِنَّ رَبَّكَ لَبِالْمِرْصَادِ|sesungguhnya Tuhanmu benar-benar mengawasi.
+89|Al-Fajr|15|فَأَمَّا الْإِنسَانُ إِذَا مَا ابْتَلَاهُ رَبُّهُ فَأَكْرَمَهُ وَنَعَّمَهُ فَيَقُولُ رَبِّي أَكْرَمَنِ|Adapun manusia apabila Tuhannya mengujinya lalu dia dimuliakan-Nya dan diberi-Nya kesenangan, maka dia akan berkata:"Tuhanku telah memuliakanku."
+89|Al-Fajr|16|وَأَمَّا إِذَا مَا ابْتَلَاهُ فَقَدَرَ عَلَيْهِ رِزْقَهُ فَيَقُولُ رَبِّي أَهَانَنِ|Adapun bila Tuhannya mengujinya lalu membatasi rezekinya maka dia berkata:"Tuhanku menghinakanku."
+89|Al-Fajr|17|كَلَّا بَل لَّا تُكْرِمُونَ الْيَتِيمَ|Sekali-kali tidak (demikian), sebenarnya kamu tidak memuliakan anak yatim,
+89|Al-Fajr|18|وَلَا تَحَاضُّونَ عَلَىٰ طَعَامِ الْمِسْكِينِ|dan kamu tidak saling mengajak memberi makan orang miskin,
+89|Al-Fajr|19|وَتَأْكُلُونَ التُّرَاثَ أَكْلًا لَّمًّا|dan kamu memakan harta pusaka dengan cara mencampur baurkan (yang halal dan yang batil),
+89|Al-Fajr|20|وَتُحِبُّونَ الْمَالَ حُبًّا جَمًّا|dan kamu mencintai harta benda dengan kecintaan yang berlebihan.
+89|Al-Fajr|21|كَلَّا إِذَا دُكَّتِ الْأَرْضُ دَكًّا دَكًّا|Jangan (berbuat demikian). Apabila bumi digoncangkan berturut-turut,
+89|Al-Fajr|22|وَجَاءَ رَبُّكَ وَالْمَلَكُ صَفًّا صَفًّا|dan datanglah Tuhanmu; sedang malaikat berbaris-baris.
+89|Al-Fajr|23|وَجِيءَ يَوْمَئِذٍ بِجَهَنَّمَ|Dan pada hari itu diperlihatkan neraka Jahanam; dan pada hari itu ingatlah manusia, akan tetapi tidak berguna lagi mengingat itu baginya.
+89|Al-Fajr|24|يَقُولُ يَا لَيْتَنِي قَدَّمْتُ لِحَيَاتِي|Dia mengatakan:"Alangkah baiknya kiranya aku dahulu mengerjakan (amal saleh) untuk hidupku ini."
+89|Al-Fajr|25|فَيَوْمَئِذٍ لَّا يُعَذِّبُ عَذَابَهُ أَحَدٌ|Maka pada hari itu tiada seorangpun yang menyiksa seperti siksa-Nya.
+89|Al-Fajr|26|وَلَا يُوثِقُ وَثَاقَهُ أَحَدٌ|dan tiada seorangpun yang mengikat seperti ikatan-Nya.
+89|Al-Fajr|27|يَا أَيَّتُهَا النَّفْسُ الْمُطْمَئِنَّةُ|Hai jiwa yang tenang.
+89|Al-Fajr|28|ارْجِعِي إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً|Kembalilah kepada Tuhanmu dengan hati yang puas lagi diridai-Nya.
+89|Al-Fajr|29|فَادْخُلِي فِي عِبَادِي|Maka masuklah ke dalam jemaah hamba-hamba-Ku,
+89|Al-Fajr|30|وَادْخُلِي جَنَّتِي|masuklah ke dalam surga-Ku.
+
+90|Al-Balad|1|لَا أُقْسِمُ بِهَٰذَا الْبَلَدِ|Aku benar-benar bersumpah dengan kota ini (Mekah),
+90|Al-Balad|2|وَأَنتَ حِلٌّ بِهَٰذَا الْبَلَدِ|dan kamu (Muhammad) bertempat di kota Mekah ini,
+90|Al-Balad|3|وَوَالِدٍ وَمَا وَلَدَ|dan demi bapak dan anaknya.
+90|Al-Balad|4|لَقَدْ خَلَقْنَا الْإِنسَانَ فِي كَبَدٍ|Sesungguhnya Kami telah menciptakan manusia berada dalam susah payah.
+90|Al-Balad|5|أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ|Apakah manusia itu menyangka bahwa sekali-kali tiada seorangpun yang berkuasa atasnya?
+90|Al-Balad|6|يَقُولُ أَهْلَكْتُ مَالًا لُّبَدًا|Dan mengatakan:"Aku telah menghabiskan harta yang banyak."
+90|Al-Balad|7|أَيَحْسَبُ أَن لَّمْ يَرَهُ أَحَدٌ|Apakah dia menyangka bahwa tiada seorangpun yang melihatnya?
+90|Al-Balad|8|أَلَمْ نَجْعَل لَّهُ عَيْنَيْنِ|Bukankah Kami telah memberikan kepadanya dua buah mata,
+90|Al-Balad|9|وَلِسَانًا وَشَفَتَيْنِ|lidah dan dua buah bibir?
+90|Al-Balad|10|وَهَدَيْنَاهُ النَّجْدَيْنِ|Dan Kami telah menunjukkan kepadanya dua jalan (kebajikan dan kejahatan).
+90|Al-Balad|11|فَلَا اقْتَحَمَ الْعَقَبَةَ|Tetapi dia tiada menempuh jalan yang mendaki lagi sukar.
+90|Al-Balad|12|وَمَا أَدْرَاكَ مَا الْعَقَبَةُ|Tahukah kamu apakah jalan yang mendaki lagi sukar itu?
+90|Al-Balad|13|فَكُّ رَقَبَةٍ|(yaitu) melepaskan budak dari perbudakan,
+90|Al-Balad|14|أَوْ إِطْعَامٌ فِي يَوْمٍ ذِي مَسْغَبَةٍ|atau memberi makan pada hari kelaparan,
+90|Al-Balad|15|يَتِيمًا ذَا مَقْرَبَةٍ|(kepada) anak yatim yang ada hubungan kerabat,
+90|Al-Balad|16|أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ|atau kepada orang miskin yang sangat fakir.
+90|Al-Balad|17|ثُمَّ كَانَ مِنَ الَّذِينَ آمَنُوا وَتَوَاصَوْا بِالصَّبْرِ وَتَوَاصَوْا بِالْمَرْحَمَةِ|Dan dia (tidak pula) termasuk orang-orang yang beriman dan saling berpesan untuk bersabar dan saling berpesan untuk berkasih sayang.
+90|Al-Balad|18|أُولَٰئِكَ أَصْحَابُ الْمَيْمَنَةِ|Mereka (orang-orang yang beriman dan saling berpesan itu) adalah golongan kanan.
+90|Al-Balad|19|وَالَّذِينَ كَفَرُوا بِآيَاتِنَا هُمْ أَصْحَابُ الْمَشْأَمَةِ|Dan orang-orang yang kafir kepada ayat-ayat Kami, mereka itu adalah golongan kiri.
+90|Al-Balad|20|عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌ|Mereka berada dalam neraka yang ditutup rapat.
+
+91|Ash-Shams|1|وَالشَّمْسِ وَضُحَاهَا|Demi matahari dan cahayanya di pagi hari,
+91|Ash-Shams|2|وَالْقَمَرِ إِذَا تَلَاهَا|dan bulan apabila mengiringinya,
+91|Ash-Shams|3|وَالنَّهَارِ إِذَا جَلَّاهَا|dan siang apabila menampakkannya,
+91|Ash-Shams|4|وَاللَّيْلِ إِذَا يَغْشَاهَا|dan malam apabila menutupinya,
+91|Ash-Shams|5|وَالسَّمَاءِ وَمَا بَنَاهَا|dan langit serta pembinaannya,
+91|Ash-Shams|6|وَالْأَرْضِ وَمَا طَحَاهَا|dan bumi serta penghamparannya,
+91|Ash-Shams|7|وَنَفْسٍ وَمَا سَوَّاهَا|dan jiwa serta penyempurnaannya (ciptaannya),
+91|Ash-Shams|8|فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَاهَا|maka Allah mengilhamkan kepada jiwa itu (jalan) kefasikan dan ketakwaannya.
+91|Ash-Shams|9|قَدْ أَفْلَحَ مَن زَكَّاهَا|sesungguhnya beruntunglah orang yang mensucikan jiwa itu,
+91|Ash-Shams|10|وَقَدْ خَابَ مَن دَسَّاهَا|dan sesungguhnya merugilah orang yang mengotorinya.
+91|Ash-Shams|11|كَذَّبَتْ ثَمُودُ بِطَغْوَاهَا|(Kaum) Tsamud telah mendustakan (rasulnya) karena mereka melampaui batas,
+91|Ash-Shams|12|إِذِ انبَعَثَ أَشْقَاهَا|ketika bangkit orang yang paling celaka di antara mereka,
+91|Ash-Shams|13|فَقَالَ لَهُمْ رَسُولُ اللَّهِ نَاقَةَ اللَّهِ وَسُقْيَاهَا|lalu Rasul Allah (Saleh) berkata kepada mereka:"(Biarkanlah) unta betina Allah dan minumannya."
+91|Ash-Shams|14|فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنبِهِمْ فَسَوَّاهَا|Lalu mereka mendustakannya dan menyembelih unta itu, maka Tuhan mereka membinasakan mereka disebabkan dosa mereka, lalu Allah meratakannya (dengan tanah).
+91|Ash-Shams|15|وَلَا يَخَافُ عُقْبَاهَا|Dan Allah tidak takut terhadap akibat tindakan-Nya itu.
+
+92|Al-Layl|1|وَاللَّيْلِ إِذَا يَغْشَىٰ|Demi malam apabila menutupi (cahaya siang),
+92|Al-Layl|2|وَالنَّهَارِ إِذَا تَجَلَّىٰ|dan siang apabila terang benderang,
+92|Al-Layl|3|وَمَا خَلَقَ الذَّكَرَ وَالْأُنثَىٰ|dan penciptaan laki-laki dan perempuan,
+92|Al-Layl|4|إِنَّ سَعْيَكُمْ لَشَتَّىٰ|sesungguhnya usaha kamu memang berbeda-beda.
+92|Al-Layl|5|فَأَمَّا مَنْ أَعْطَىٰ وَاتَّقَىٰ|Adapun orang yang memberikan (hartanya di jalan Allah) dan bertakwa,
+92|Al-Layl|6|وَصَدَّقَ بِالْحُسْنَىٰ|dan membenarkan adanya pahala yang terbaik (surga),
+92|Al-Layl|7|فَسَنُيَسِّرُهُ لِلْيُسْرَىٰ|maka Kami kelak akan menyiapkan baginya jalan yang mudah.
+92|Al-Layl|8|وَأَمَّا مَن بَخِلَ وَاسْتَغْنَىٰ|Dan adapun orang-orang yang bakhil dan merasa dirinya cukup,
+92|Al-Layl|9|وَكَذَّبَ بِالْحُسْنَىٰ|serta mendustakan pahala terbaik,
+92|Al-Layl|10|فَسَنُيَسِّرُهُ لِلْعُسْرَىٰ|maka kelak Kami akan menyiapkan baginya (jalan) yang sukar.
+92|Al-Layl|11|وَمَا يُغْنِي عَنْهُ مَالُهُ إِذَا تَرَدَّىٰ|Dan hartanya tidak bermanfaat baginya apabila ia telah binasa.
+92|Al-Layl|12|إِنَّ عَلَيْنَا لَلْهُدَىٰ|Sesungguhnya kewajiban Kamilah memberi petunjuk,
+92|Al-Layl|13|وَإِنَّ لَنَا لَلْآخِرَةَ وَالْأُولَىٰ|dan sesungguhnya kepunyaan Kamilah akhirat dan dunia.
+92|Al-Layl|14|فَأَنذَرْتُكُمْ نَارًا تَلَظَّىٰ|Maka Kami memperingatkan kamu dengan neraka yang menyala-nyala.
+92|Al-Layl|15|لَا يَصْلَاهَا إِلَّا الْأَشْقَى|Tidak ada yang masuk ke dalamnya kecuali orang yang paling celaka,
+92|Al-Layl|16|الَّذِي كَذَّبَ وَتَوَلَّىٰ|yang mendustakan (kebenaran) dan berpaling (dari iman).
+92|Al-Layl|17|وَسَيُجَنَّبُهَا الْأَتْقَى|Dan kelak akan dijauhkan orang yang paling takwa dari neraka itu,
+92|Al-Layl|18|الَّذِي يُؤْتِي مَالَهُ يَتَزَكَّىٰ|yang menafkahkan hartanya (di jalan Allah) untuk membersihkannya,
+92|Al-Layl|19|وَمَا لِأَحَدٍ عِندَهُ مِن نِّعْمَةٍ تُجْزَىٰ|padahal tidak ada seorangpun memberikan suatu nikmat kepadanya yang harus dibalasnya,
+92|Al-Layl|20|إِلَّا ابْتِغَاءَ وَجْهِ رَبِّهِ الْأَعْلَىٰ|tetapi (dia memberikan itu semata-mata) karena mencari keridhaan Tuhannya Yang Maha Tinggi.
+92|Al-Layl|21|وَلَسَوْفَ يَرْضَىٰ|Dan kelak dia benar-benar mendapat kepuasan.
+
+93|Ad-Duha|1|وَالضُّحَىٰ|Demi waktu matahari sepenggalahan naik,
+93|Ad-Duha|2|وَاللَّيْلِ إِذَا سَجَىٰ|dan demi malam apabila telah sunyi (gelap),
+93|Ad-Duha|3|مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ|Tuhanmu tiada meninggalkan kamu dan tiada (pula) benci kepadamu.
+93|Ad-Duha|4|وَلَلْآخِرَةُ خَيْرٌ لَّكَ مِنَ الْأُولَىٰ|Dan sesungguhnya hari kemudian itu lebih baik bagimu daripada yang sekarang (permulaan).
+93|Ad-Duha|5|وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ|Dan kelak Tuhanmu pasti memberikan karunia-Nya kepadamu, lalu (hati) kamu menjadi puas.
+93|Ad-Duha|6|أَلَمْ يَجِدْكَ يَتِيمًا فَآوَىٰ|Bukankah Dia mendapatimu sebagai seorang yatim, lalu Dia melindungimu?
+93|Ad-Duha|7|وَوَجَدَكَ ضَالًّا فَهَدَىٰ|Dan Dia mendapatimu sebagai seorang yang bingung, lalu Dia memberikan petunjuk.
+93|Ad-Duha|8|وَوَجَدَكَ عَائِلًا فَأَغْنَىٰ|Dan Dia mendapatimu sebagai seorang yang kekurangan, lalu Dia memberikan kecukupan.
+93|Ad-Duha|9|فَأَمَّا الْيَتِيمَ فَلَا تَقْهَرْ|Sebab itu, terhadap anak yatim janganlah kamu berlaku sewenang-wenang.
+93|Ad-Duha|10|وَأَمَّا السَّائِلَ فَلَا تَنْهَرْ|Dan terhadap orang yang minta-minta, janganlah kamu menghardiknya.
+93|Ad-Duha|11|وَأَمَّا بِنِعْمَةِ رَبِّكَ فَحَدِّثْ|Dan terhadap nikmat Tuhanmu, maka hendaklah kamu siarkan.
+
+94|Ash-Insyirah|1|أَلَمْ نَشْرَحْ لَكَ صَدْرَكَ|Bukankah Kami telah melapangkan untukmu dadamu?
+94|Ash-Insyirah|2|وَوَضَعْنَا عَنكَ وِزْرَكَ|Dan Kami telah menghilangkan daripadamu bebanmu,
+94|Ash-Insyirah|3|الَّذِي أَنقَضَ ظَهْرَكَ|yang memberatkan punggungmu?
+94|Ash-Insyirah|4|وَرَفَعْنَا لَكَ ذِكْرَكَ|Dan Kami tinggikan bagimu sebutan (nama)mu,
+94|Ash-Insyirah|5|فَإِنَّ مَعَ الْعُسْرِ يُسْرًا|Karena sesungguhnya sesudah kesulitan itu ada kemudahan,
+94|Ash-Insyirah|6|إِنَّ مَعَ الْعُسْرِ يُسْرًا|sesungguhnya sesudah kesulitan itu ada kemudahan.
+94|Ash-Insyirah|7|فَإِذَا فَرَغْتَ فَانصَبْ|Maka apabila kamu telah selesai (dari sesuatu urusan), kerjakanlah dengan sungguh-sungguh (urusan) yang lain,
+94|Ash-Insyirah|8|وَإِلَىٰ رَبِّكَ فَارْغَبْ|dan hanya kepada Tuhanmulah hendaknya kamu berharap.
+
+95|At-Tin|1|وَالتِّينِ وَالزَّيْتُونِ|Demi (buah) Tin dan (buah) Zaitun,
+95|At-Tin|2|وَطُورِ سِينِينَ|dan demi bukit Sinai,
+95|At-Tin|3|وَهَٰذَا الْبَلَدِ الْأَمِينِ|dan demi kota (Mekah) ini yang aman,
+95|At-Tin|4|لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ|sesungguhnya Kami telah menciptakan manusia dalam bentuk yang sebaik-baiknya.
+95|At-Tin|5|ثُمَّ رَدَدْنَاهُ أَسْفَلَ سَافِلِينَ|Kemudian Kami kembalikan dia ke tempat yang serendah-rendahnya (neraka),
+95|At-Tin|6|إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ|kecuali orang-orang yang beriman dan mengerjakan amal saleh; maka bagi mereka pahala yang tiada putus-putusnya.
+95|At-Tin|7|فَمَا يُكَذِّبُكَ بَعْدُ بِالدِّينِ|Maka apakah yang menyebabkan kamu mendustakan (hari) pembalasan sesudah (adanya keterangan-keterangan) itu?
+95|At-Tin|8|أَلَيْسَ اللَّهُ بِأَحْكَمِ الْحَاكِمِينَ|Bukankah Allah Hakim yang seadil-adilnya?
+
+96|Al-Alaq|1|اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ|Bacalah dengan (menyebut) nama Tuhanmu Yang menciptakan,
+96|Al-Alaq|2|خَلَقَ الْإِنسَانَ مِنْ عَلَقٍ|Dia telah menciptakan manusia dari segumpal darah.
+96|Al-Alaq|3|اقْرَأْ وَرَبُّكَ الْأَكْرَمُ|Bacalah, dan Tuhanmulah Yang Maha Pemurah,
+96|Al-Alaq|4|الَّذِي عَلَّمَ بِالْقَلَمِ|Yang mengajar (manusia) dengan perantaraan kalam,
+96|Al-Alaq|5|عَلَّمَ الْإِنسَانَ مَا لَمْ يَعْلَمْ|Dia mengajar kepada manusia apa yang tidak diketahuinya.
+96|Al-Alaq|6|كَلَّا إِنَّ الْإِنسَانَ لَيَطْغَىٰ|Ketahuilah! Sesungguhnya manusia benar-benar melampaui batas,
+96|Al-Alaq|7|أَن رَّآهُ اسْتَغْنَىٰ|karena dia melihat dirinya serba cukup.
+96|Al-Alaq|8|إِنَّ إِلَىٰ رَبِّكَ الرُّجْعَىٰ|Sesungguhnya hanya kepada Tuhanmulah kembali(mu).
+96|Al-Alaq|9|أَرَأَيْتَ الَّذِي يَنْهَىٰ|Bagaimana pendapatmu tentang orang yang melarang,
+96|Al-Alaq|10|عَبْدًا إِذَا صَلَّىٰ|seorang hamba ketika mengerjakan shalat?
+96|Al-Alaq|11|أَرَأَيْتَ إِن كَانَ عَلَى الْهُدَىٰ|Bagaimana pendapatmu jika orang yang melarang itu berada di atas kebenaran,
+96|Al-Alaq|12|أَوْ أَمَرَ بِالتَّقْوَىٰ|atau dia menyuruh bertakwa (kepada Allah)?
+96|Al-Alaq|13|أَرَأَيْتَ إِن كَذَّبَ وَتَوَلَّىٰ|Bagaimana pendapatmu jika orang yang melarang itu mendustakan dan berpaling?
+96|Al-Alaq|14|أَلَمْ يَعْلَم بِأَنَّ اللَّهَ يَرَىٰ|Tidaklah dia mengetahui bahwa sesungguhnya Allah melihat segala perbuatannya?
+96|Al-Alaq|15|كَلَّا لَئِن لَّمْ يَنتَهِ لَنَسْفَعًا بِالنَّاصِيَةِ|Ketahuilah, sungguh jika dia tidak berhenti (berbuat demikian) niscaya Kami tarik ubun-ubunnya,
+96|Al-Alaq|16|نَاصِيَةٍ كَاذِبَةٍ خَاطِئَةٍ|(yaitu) ubun-ubun orang yang mendustakan lagi durhaka.
+96|Al-Alaq|17|فَلْيَدْعُ نَادِيَهُ|Maka biarlah dia memanggil golongannya (untuk menolongnya),
+96|Al-Alaq|18|سَنَدْعُ الزَّبَانِيَةَ|kelak Kami akan memanggil malaikat Zabaniyah,
+96|Al-Alaq|19|كَلَّا لَا تُطِعْهُ وَاسْجُدْ وَاقْتَرِب|sekali-kali tidak, janganlah kamu patuh kepadanya; dan sujudlah dan dekatkanlah (dirimu kepada Tuhan).
+
+97|Al-Qadr|1|إِنَّا أَنزَلْنَاهُ فِي لَيْلَةِ الْقَدْرِ|Sesungguhnya Kami telah menurunkannya (Al-Qur'an) pada malam kemuliaan.
+97|Al-Qadr|2|وَمَا أَدْرَاكَ مَا لَيْلَةُ الْقَدْرِ|Dan tahukah kamu apakah malam kemuliaan itu?
+97|Al-Qadr|3|لَيْلَةُ الْقَدْرِ خَيْرٌ مِّنْ أَلْفِ شَهْرٍ|Malam kemuliaan itu lebih baik dari seribu bulan.
+97|Al-Qadr|4|تَنَزَّلُ الْمَلَائِكَةُ وَالرُّوحُ فِيهَا بِإِذْنِ رَبِّهِم مِّن كُلِّ أَمْرٍ|Pada malam itu turun malaikat-malaikat dan malaikat Jibril dengan izin Tuhannya untuk mengatur segala urusan.
+97|Al-Qadr|5|سَلَامٌ هِيَ حَتَّىٰ مَطْلَعِ الْفَجْرِ|Malam itu (penuh) kesejahteraan sampai terbit fajar.
+
+98|Al-Bayyinah|1|لَمْ يَكُنِ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ مُنفَكِّينَ|Orang-orang kafir yakni ahli kitab dan orang-orang musyrik (mengatakan bahwa mereka) tidak akan meninggalkan (agamanya) sebelum datang kepada mereka bukti yang nyata,
+98|Al-Bayyinah|2|رَسُولٌ مِّنَ اللَّهِ يَتْلُو صُحُفًا مُّطَهَّرَةً|(yaitu) seorang Rasul dari Allah (Muhammad) yang membacakan lembaran-lembaran yang disucikan (Al-Qur'an),
+98|Al-Bayyinah|3|فِيهَا كُتُبٌ قَيِّمَةٌ|di dalamnya terdapat (isi) kitab-kitab yang lurus (benar).
+98|Al-Bayyinah|4|وَمَا تَفَرَّقَ الَّذِينَ أُوتُوا الْكِتَابَ إِلَّا مِن بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَةُ|Dan tidaklah berpecah belah orang-orang yang didatangkan Al-Kitab (kepada mereka) melainkan sesudah datang kepada mereka bukti yang nyata.
+98|Al-Bayyinah|5|وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ|Padahal mereka tidak disuruh kecuali supaya menyembah Allah dengan memurnikan ketaatan kepada-Nya dalam (menjalankan) agama yang lurus, dan supaya mereka mendirikan shalat dan menunaikan zakat; dan yang demikian itulah agama yang lurus (benar).
+98|Al-Bayyinah|6|إِنَّ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ فِي نَارِ جَهَنَّمَ|Sesungguhnya orang-orang yang kafir yakni ahli kitab dan orang-orang yang musyrik (akan masuk) ke neraka Jahannam; mereka kekal di dalamnya. Mereka itu adalah seburuk-buruk makhluk.
+98|Al-Bayyinah|7|إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أُولَٰئِكَ هُمْ خَيْرُ الْبَرِيَّةِ|Sesungguhnya orang-orang yang beriman dan mengerjakan amal saleh, mereka itu adalah sebaik-baik makhluk.
+98|Al-Bayyinah|8|جَزَاؤُهُمْ عِندَ رَبِّهِمْ جَنَّاتُ عَدْنٍ|Balasan mereka di sisi Tuhan mereka ialah surga 'And yang mengalir di bawahnya sungai-sungai; mereka kekal di dalamnya selama-lamanya. Allah ridha terhadap mereka dan merekapun ridha kepada-Nya. Yang demikian itu adalah (balasan) bagi orang yang takut kepada Tuhannya.
+
+99|Az-Zalzalah|1|إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا|Apabila bumi diguncangkan dengan guncangan (yang dahsyat),
+99|Az-Zalzalah|2|وَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا|dan bumi telah mengeluarkan beban-beban berat (yang dikandung)nya,
+99|Az-Zalzalah|3|وَقَالَ الْإِنسَانُ مَا لَهَا|dan manusia bertanya:"Mengapa bumi (menjadi begini)?"
+99|Az-Zalzalah|4|يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا|pada hari itu bumi menceritakan beritanya,
+99|Az-Zalzalah|5|بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا|karena sesungguhnya Tuhanmu telah memerintahkan (yang demikian itu) kepadanya.
+99|Az-Zalzalah|6|يَوْمَئِذٍ يَصْدُرُ النَّاسُ أَشْتَاتًا|Pada hari itu manusia ke luar dari kuburnya dalam keadaan bermacam-macam, supaya diperlihatkan kepada mereka (balasan) pekerjaan mereka,
+99|Az-Zalzalah|7|فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ|Barangsiapa yang mengerjakan kebaikan seberat dzarrahpun, niscaya dia akan melihat (balasan)nya.
+99|Az-Zalzalah|8|وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ|Dan barangsiapa yang mengerjakan kejahatan sebesar dzarrahpun, niscaya dia akan melihat (balasan)nya pula.
+
+100|Al-Adiyat|1|وَالْعَادِيَاتِ ضَبْحًا|Demi kuda perang yang berlari kencang dengan terengah-engah,
+100|Al-Adiyat|2|فَالْمُورِيَاتِ قَدْحًا|dan kuda yang mencetuskan api dengan pukulan (kuku kakinya),
+100|Al-Adiyat|3|فَالْمُغِيرَاتِ صُبْحًا|dan kuda yang menyerang dengan tiba-tiba di waktu pagi,
+100|Al-Adiyat|4|فَأَثَرْنَ بِهِ نَقْعًا|maka ia menerbangkan debu,
+100|Al-Adiyat|5|فَوَسَطْنَ بِهِ جَمْعًا|dan menyerbu ke tengah-tengah kumpulan musuh,
+100|Al-Adiyat|6|إِنَّ الْإِنسَانَ لِرَبِّهِ لَكَنُودٌ|sesungguhnya manusia itu sangat ingkar, tidak berterima kasih kepada Tuhannya,
+100|Al-Adiyat|7|وَإِنَّهُ عَلَىٰ ذَٰلِكَ لَشَهِيدٌ|dan sesungguhnya manusia itu menyaksikan (sendiri) keingkarannya,
+100|Al-Adiyat|8|وَإِنَّهُ لِحُبِّ الْخَيْرِ لَشَدِيدٌ|dan sesungguhnya dia sangat bakhil karena cintanya kepada harta.
+100|Al-Adiyat|9|أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ|Maka apakah dia tidak mengetahui apabila dibangkitkan apa yang ada di dalam kubur,
+100|Al-Adiyat|10|وَحُصِّلَ مَا فِي الصُّدُورِ|dan dilahirkan apa yang ada di dalam dada,
+100|Al-Adiyat|11|إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌ|sesungguhnya Tuhan mereka pada hari itu Maha Mengetahui keadaan mereka.
+
+101|Al-Qariah|1|الْقَارِعَةُ|Hari Kiamat,
+101|Al-Qariah|2|مَا الْقَارِعَةُ|apakah hari Kiamat itu?
+101|Al-Qariah|3|وَمَا أَدْرَاكَ مَا الْقَارِعَةُ|Tahukah kamu apakah hari Kiamat itu?
+101|Al-Qariah|4|يَوْمَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوثِ|Pada hari itu manusia adalah seperti anai-anai yang bertebaran,
+101|Al-Qariah|5|وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنفُوشِ|dan gunung-gunung adalah seperti bulu yang dihambur-hamburkan.
+101|Al-Qariah|6|فَأَمَّا مَن ثَقُلَتْ مَوَازِينُهُ|Dan adapun orang-orang yang berat timbangan (kebaikan)nya,
+101|Al-Qariah|7|فَهُوَ فِي عِيشَةٍ رَّاضِيَةٍ|maka dia berada dalam kehidupan yang memuaskan.
+101|Al-Qariah|8|وَأَمَّا مَنْ خَفَّتْ مَوَازِينُهُ|Dan adapun orang-orang yang ringan timbangan (kebaikan)nya,
+101|Al-Qariah|9|فَأُمُّهُ هَاوِيَةٌ|maka tempat kembalinya adalah neraka Hawiyah.
+101|Al-Qariah|10|وَمَا أَدْرَاكَ مَا هِيَهْ|Tahukah kamu apakah neraka Hawiyah itu?
+101|Al-Qariah|11|نَارٌ حَامِيَةٌ|(Yaitu) api yang sangat panas.
+
+102|At-Takathur|1|أَلْهَاكُمُ التَّكَاثُرُ|Bermegah-megahan telah melalaikan kamu,
+102|At-Takathur|2|حَتَّىٰ زُرْتُمُ الْمَقَابِرَ|sampai kamu masuk ke dalam kubur.
+102|At-Takathur|3|كَلَّا سَوْفَ تَعْلَمُونَ|Janganlah begitu, kelak kamu akan mengetahui (akibat perbuatanmu itu),
+102|At-Takathur|4|ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ|dan janganlah begitu, kelak kamu akan mengetahui.
+102|At-Takathur|5|كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ|Janganlah begitu, jika kamu mengetahui dengan pengetahuan yang yakin,
+102|At-Takathur|6|لَتَرَوُنَّ الْجَحِيمَ|niscaya kamu benar-benar akan melihat neraka Jahiim,
+102|At-Takathur|7|ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ|dan sesungguhnya kamu benar-benar akan melihatnya dengan 'ainul yaqin,
+102|At-Takathur|8|ثُمَّ لَتُسْأَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ|kemudian kamu pasti akan ditanyai pada hari itu tentang kenikmatan (yang kamu megah-megahkan di dunia itu).
+
+103|Al-Asr|1|وَالْعَصْرِ|Demi masa.
+103|Al-Asr|2|إِنَّ الْإِنسَانَ لَفِي خُسْرٍ|Sesungguhnya manusia itu benar-benar dalam kerugian,
+103|Al-Asr|3|إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ|kecuali orang-orang yang beriman dan mengerjakan amal saleh dan nasehat menasehati supaya mentaati kebenaran dan nasehat menasehati supaya menetapi kesabaran.
+
+104|Al-Humazah|1|وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ|Kecelakaanlah bagi setiap pengumpat lagi pencela,
+104|Al-Humazah|2|الَّذِي جَمَعَ مَالًا وَعَدَّدَهُ|yang mengumpulkan harta dan menghitung-hitung,
+104|Al-Humazah|3|يَحْسَبُ أَنَّ مَالَهُ أَخْلَدَهُ|dia mengira bahwa hartanya itu dapat mengkekalkannya.
+104|Al-Humazah|4|كَلَّا لَيُنبَذَنَّ فِي الْحُطَمَةِ|Sekali-kali tidak! Sesungguhnya dia benar-benar akan dilemparkan ke dalam Huthamah.
+104|Al-Humazah|5|وَمَا أَدْرَاكَ مَا الْحُطَمَةُ|Dan tahukah kamu apa Huthamah itu?
+104|Al-Humazah|6|نَارُ اللَّهِ الْمُوقَدَةُ|(Yaitu) api (yang disediakan) Allah yang dinyalakan,
+104|Al-Humazah|7|الَّتِي تَطَّلِعُ عَلَى الْأَفْئِدَةِ|yang (membakar) sampai ke hati.
+104|Al-Humazah|8|إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌ|Sesungguhnya api itu ditutup rapat atas mereka,
+104|Al-Humazah|9|فِي عَمَدٍ مُّمَدَّدَةٍ|(sedang mereka itu) diikat pada tiang-tiang yang panjang.
+
+105|Al-Fil|1|أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ|Apakah kamu tidak memperhatikan bagaimana Tuhanmu telah bertindak terhadap tentara bergajah?
+105|Al-Fil|2|أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ|Bukankah Dia telah menjadikan tipu daya mereka (untuk menghancurkan Ka'bah) itu sia-sia?
+105|Al-Fil|3|وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ|dan Dia mengirimkan kapada mereka burung yang berbondong-bondong,
+105|Al-Fil|4|تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ|yang melempari mereka dengan batu (berasal) dari tanah yang terbakar,
+105|Al-Fil|5|فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍ|lalu Dia menjadikan mereka seperti daun-daun yang dimakan (ulat).
+
+106|Quraysh|1|لِإِيلَافِ قُرَيْشٍ|Karena kebiasaan orang-orang Quraisy,
+106|Quraysh|2|إِيلَافِهِمْ رِحْلَةَ الشِّتَاءِ وَالصَّيْفِ|(yaitu) kebiasaan mereka bepergian pada musim dingin dan musim panas.
+106|Quraysh|3|فَلْيَعْبُدُوا رَبَّ هَٰذَا الْبَيْتِ|Maka hendaklah mereka menyembah Tuhan Pemilik rumah ini (Ka'bah).
+106|Quraysh|4|الَّذِي أَطْعَمَهُم مِّن جُوعٍ وَآمَنَهُم مِّنْ خَوْفٍ|Yang telah memberi makanan kepada mereka untuk menghilangkan lapar dan mengamankan mereka dari ketakutan.
+
+107|Al-Maun|1|أَرَأَيْتَ الَّذِي يُكَذِّبُ بِالدِّينِ|Tahukah kamu (orang) yang mendustakan agama?
+107|Al-Maun|2|فَذَٰلِكَ الَّذِي يَدُعُّ الْيَتِيمَ|Itulah orang yang menghardik anak yatim,
+107|Al-Maun|3|وَلَا يَحُضُّ عَلَىٰ طَعَامِ الْمِسْكِينِ|dan tidak menganjurkan memberi makan orang miskin.
+107|Al-Maun|4|فَوَيْلٌ لِّلْمُصَلِّينَ|Maka kecelakaanlah bagi orang-orang yang shalat,
+107|Al-Maun|5|الَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ|(yaitu) orang-orang yang lalai dari shalatnya,
+107|Al-Maun|6|الَّذِينَ هُمْ يُرَاءُونَ|orang-orang yang berbuat riya,
+107|Al-Maun|7|وَيَمْنَعُونَ الْمَاعُونَ|dan enggan (menolong dengan) barang berguna.
+
+108|Al-Kawthar|1|إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ|Sesungguhnya Kami telah memberikan kepadamu nikmat yang banyak.
+108|Al-Kawthar|2|فَصَلِّ لِرَبِّكَ وَانْحَرْ|Maka dirikanlah shalat karena Tuhanmu; dan berkorbanlah.
+108|Al-Kawthar|3|إِنَّ شَانِئَكَ هُوَ الْأَبْتَرُ|Sesungguhnya orang-orang yang membenci kamu dialah yang terputus.
+
+109|Al-Kafirun|1|قُلْ يَا أَيُّهَا الْكَافِرُونَ|Katakanlah:"Hai orang-orang kafir,
+109|Al-Kafirun|2|لَا أَعْبُدُ مَا تَعْبُدُونَ|aku tidak akan menyembah apa yang kamu sembah.
+109|Al-Kafirun|3|وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ|Dan kamu bukan penyembah Tuhan yang aku sembah.
+109|Al-Kafirun|4|وَلَا أَنَا عَابِدٌ مَّا عَبَدتُّمْ|Dan aku tidak pernah menjadi penyembah apa yang kamu sembah,
+109|Al-Kafirun|5|وَلَا أَنتُمْ عَابِدُونَ مَا أَعْبُدُ|dan kamu tidak pernah (pula) menjadi penyembah Tuhan yang aku sembah.
+109|Al-Kafirun|6|لَكُمْ دِينُكُمْ وَلِيَ دِينِ|Untukmu agamamu, dan untukkulah, agamaku."
+
+110|An-Nasr|1|إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ|Apabila telah datang pertolongan Allah dan kemenangan,
+110|An-Nasr|2|وَرَأَيْتَ النَّاسَ يَدْخُلُونَ فِي دِينِ اللَّهِ أَفْوَاجًا|dan kamu lihat manusia masuk agama Allah dengan berbondong-bondong,
+110|An-Nasr|3|فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ|maka bertasbihlah dengan memuji Tuhanmu dan mohonlah ampun kepada-Nya.
+110|An-Nasr|4|إِنَّهُ كَانَ تَوَّابًا|Sesungguhnya Dia adalah Maha Penerima taubat.
+
+111|Al-Lahab|1|تَبَّتْ يَدَا أَبِي لَهَبٍ وَتَبَّ|Binasalah kedua tangan Abu Lahab dan sesungguhnya dia akan binasa.
+111|Al-Lahab|2|مَا أَغْنَىٰ عَنْهُ مَالُهُ وَمَا كَسَبَ|Tidaklah berfaedah kepadanya harta bendanya dan apa yang ia usahakan.
+111|Al-Lahab|3|سَيَصْلَىٰ نَارًا ذَاتَ لَهَبٍ|Kelak dia akan masuk ke dalam api yang bergejolak.
+111|Al-Lahab|4|وَامْرَأَتُهُ حَمَّالَةَ الْحَطَبِ|Dan (begitu pula) istrinya, pembawa kayu bakar.
+111|Al-Lahab|5|فِي جِيدِهَا حَبْلٌ مِّن مَّسَدٍ|Yang di lehernya ada tali dari sabut.
+
+112|Al-Ikhlas|1|قُلْ هُوَ اللَّهُ أَحَدٌ|Katakanlah:"Dialah Allah, Yang Maha Esa.
+112|Al-Ikhlas|2|اللَّهُ الصَّمَدُ|Allah adalah Tuhan yang bergantung kepada-Nya segala sesuatu.
+112|Al-Ikhlas|3|لَمْ يَلِدْ وَلَمْ يُولَدْ|Dia tiada beranak dan tidak pula diperanakkan,
+112|Al-Ikhlas|4|وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ|dan tidak ada seorangpun yang setara dengan Dia."
+
+113|Al-Falaq|1|قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ|Katakanlah:"Aku berlindung kepada Tuhan Yang Menguasai subuh,
+113|Al-Falaq|2|مِن شَرِّ مَا خَلَقَ|dari kejahatan makhluk-Nya,
+113|Al-Falaq|3|وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ|dan dari kejahatan malam apabila telah gelap gulita,
+113|Al-Falaq|4|وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ|dan dari kejahatan wanita-wanita tukang sihir yang menghembus pada buhul-buhul,
+113|Al-Falaq|5|وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ|dan dari kejahatan pendengki bila ia dengki."
+
+114|An-Nas|1|قُلْ أَعُوذُ بِرَبِّ النَّاسِ|Katakanlah:"Aku berlindung kepada Tuhan (yang memelihara dan menguasai) manusia.
+114|An-Nas|2|مَلِكِ النَّاسِ|Raja manusia.
+114|An-Nas|3|إِلَٰهِ النَّاسِ|Sembahan manusia.
+114|An-Nas|4|مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ|Dari kejahatan (bisikan) syaitan yang biasa bersembunyi,
+114|An-Nas|5|الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ|yang membisikkan (kejahatan) ke dalam dada manusia,
+114|An-Nas|6|مِنَ الْجِنَّةِ وَالنَّاسِ|dari (golongan) jin dan manusia.
